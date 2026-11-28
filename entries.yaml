@@ -1486,3 +1486,14 @@
   tags: [cli, mcp, image-to-video]
   b2_integration: ""
   last_verified: 2026-11-11
+
+- name: RapVideoAI
+  url: https://rapvideoai.com
+  docs_url: https://rapvideoai.com/developers
+  github: peacefullmind/rapvideoai-mcp
+  description: Hosted OAuth MCP server (Streamable HTTP, 8 tools) plus MIT-licensed agent plugin manifests with skills for searching trend video effects and turning user photos into lip-synced rap songs, dance and meme videos.
+  category: sdks-and-developer-tooling
+  license: MIT
+  tags: [mcp, image-to-video, lip-sync]
+  b2_integration: ""
+  last_verified: 2026-11-28
