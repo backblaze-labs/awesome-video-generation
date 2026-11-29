@@ -97,8 +97,8 @@
 
 - name: Kling AI
   url: https://kling.ai/dev/api
-  docs_url: https://kling.ai/app/mcp/guide
-  description: Kuaishou video API plus official OAuth MCP, Claude and Antigravity plugins, and npm CLI packages for image and video workflows; Global and China use separate endpoints and accounts. Kling 4.0 API supports up to 30 seconds and 4K.
+  docs_url: https://kling.ai/document-api/api/video/4-0
+  description: Kuaishou text-to-video and image-to-video API (Kling 4.0) with async tasks, plus an official OAuth MCP server, Claude and Antigravity plugins and npm CLI packages. Global and China use separate endpoints and accounts.
   category: text-to-video-apis
   tags: [mcp, agent-plugin, cli]
   b2_integration: ""
