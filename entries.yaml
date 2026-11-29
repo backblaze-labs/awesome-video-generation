@@ -1144,6 +1144,17 @@
   b2_integration: ""
   last_verified: 2026-06-15
 
+- name: mozg-video-plugins
+  url: https://github.com/DoctorMozg/mozg-video-plugins
+  docs_url: https://github.com/DoctorMozg/mozg-video-plugins/blob/main/docs/getting-started.md
+  description: Claude Code plugins for AI video that write the brief, script and shot list, run generation on fal.ai behind a spend budget, draw 2D/3D takes locally, render with ffmpeg or DaVinci Resolve, and write upload text. The plugins share versioned JSON contracts.
+  category: sdks-and-developer-tooling
+  github: DoctorMozg/mozg-video-plugins
+  license: MIT
+  tags: [claude-code, agent-skills, video-editing]
+  b2_integration: ""
+  last_verified: 2026-11-30
+
 # ---------------- Infrastructure and Deployment ----------------
 
 - name: Lambda Labs
