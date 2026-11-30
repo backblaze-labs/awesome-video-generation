@@ -31,17 +31,21 @@ A maintainer will validate your entry, regenerate `README.md` + `llms.txt`, and 
 
 ## Inclusion requirements
 
-Every entry is a recommendation to developers, so each one must pass all four checks:
+**This list includes established tools only.** We list what developers already rely on, not new launches. Every entry is a recommendation, so each one must pass all five checks:
 
 1. **In scope** for this list (see above).
-2. **Usable today:**
+2. **Established:**
+   - public for at least 3 months: a dated release, repo, package, or changelog for this product (domain age doesn't count);
+   - one adoption signal: ≥100 GitHub stars, ≥1,000 monthly package downloads, or independent use or coverage;
+   - an identifiable owner, with every claim in the entry verifiable from public pages.
+3. **Usable today:**
    - the URL resolves;
    - a dated sign of activity in the last 12 months (release, commit, or dated changelog);
    - a developer access path: a documented public API or SDK with self-serve signup (paid is fine; waitlists and "contact sales" are not), public source with an install path, or downloadable datasets/weights with a stated license.
-3. **Not already listed.** One entry per product: a vendor's per-model SDKs, or an API plus its MCP server, are one entry. New versions update the existing entry.
-4. **Fits an existing category** in `categories.yaml`.
+4. **Not already listed.** One entry per product: a vendor's per-model SDKs, or an API plus its MCP server, are one entry. New versions update the existing entry.
+5. **Fits an existing category** in `categories.yaml`.
 
-Self-submissions are welcome and held to the same bar. Low star counts are fine; clear docs matter more.
+Self-submissions are welcome and held to the same bar. New launches are welcome to resubmit once they meet it. If we can't verify a submission from public pages, we decline it rather than ask.
 
 **We don't accept:** thin resellers of a single model, unofficial access to products that have no official API, consumer apps with no API/CLI/library, guides or directories of other tools (unless this list accepts them above), products whose primary purpose is adult content, and tools built to evade access controls (e.g. CAPTCHA solving) or impersonate real people.
 
@@ -87,7 +91,7 @@ Every entry is a YAML object in `entries.yaml`. Example:
 
 ## What happens after you submit
 
-A maintainer checks the entry against the requirements above. Small fixes (formatting, URLs, description length, merge conflicts) are made for you, keeping you as the commit author. If we need information only you have, we'll ask one specific question; if the entry is out of scope, we'll close the PR with the reason.
+A maintainer checks the entry against the requirements above. Small fixes (formatting, URLs, description length, merge conflicts) are made for you, keeping you as the commit author. If the entry doesn't meet the requirements, including if we can't verify it, we'll close the PR with the reason; you're welcome to resubmit once it does.
 
 ## Code of conduct
 
