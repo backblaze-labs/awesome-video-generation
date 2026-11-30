@@ -1486,3 +1486,14 @@
   tags: [cli, mcp, image-to-video]
   b2_integration: ""
   last_verified: 2026-11-11
+
+- name: Treza
+  url: https://www.trezalabs.com
+  docs_url: https://docs.trezalabs.com
+  description: REST API and hosted MCP server that generate video clips and images with Veo 3.1, Kling, Seedance and other models, run multi-step pipelines (script, shots, narration, captions, edit), and return each run's price before it starts.
+  category: text-to-video-apis
+  sdks:
+    - {language: Python, url: https://pypi.org/project/langchain-treza/}
+    - {language: Node, url: https://www.npmjs.com/package/@treza/ai-sdk}
+  b2_integration: ""
+  last_verified: 2026-11-30
