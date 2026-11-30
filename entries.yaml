@@ -1458,7 +1458,7 @@
   last_verified: 2026-11-04
 
 - name: Arena Text-to-Video Leaderboard
-  url: https://arena.ai/leaderboard/text-to-video
+  url: https://arena.ai/leaderboard/video/text-to-video
   description: Crowd-sourced head-to-head preference leaderboard ranking text-to-video models, with per-video cost shown alongside score.
   category: evaluation-and-observability
   b2_integration: ""
