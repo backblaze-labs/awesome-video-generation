@@ -22,8 +22,8 @@
 - [InVideo AI](https://invideo.io): Turns text prompts into full videos using Sora 2 and Veo 3.1 as underlying models. OpenAI's first official Sora 2 integration partner. 50M+ users.
 - [Katechon Arc](https://arc.katechon.technology): AI short-drama and video-ad studio with a remote MCP server (Streamable HTTP, personal API key, 38 tools) that lets agents create projects from an idea, script or novel and drive characters, storyboards, video generation and voiceover.
   - docs: https://arc.katechon.technology/developers/mcp
-- [Kling AI](https://klingai.com): Text-to-video and image-to-video from Kuaishou. Up to 30s clips at 1080p/30fps. Async task-based API. Also on fal.ai.
-  - docs: https://app.klingai.com/global/dev/document-api/quickStart/productIntroduction/overview
+- [Kling AI](https://kling.ai/dev/api): Kuaishou text-to-video and image-to-video API (Kling 4.0) with async tasks, plus an official OAuth MCP server, Claude and Antigravity plugins and npm CLI packages. Global and China use separate endpoints and accounts.
+  - docs: https://kling.ai/document-api/api/video/4-0
 - [Krea](https://www.krea.ai/features/api): Unified API for 10+ video models (Veo 3/3.1, Sora 2, Kling 2.6, Wan 2.5, Hailuo 2.3, Runway Gen-4.5, Ray 2, Seedance Pro). Job-based with webhooks. OpenAPI spec, Python/Node/Go examples.
   - docs: https://docs.krea.ai
 - [KreatorFlow](https://kreatorflow.ai/seedance-api): Seedance 2.0 (plus Fast and Mini) and Seedream through one REST API, with signed webhooks, idempotency keys and prepaid tokens.
@@ -36,11 +36,15 @@
   - docs: https://docs.magichour.ai
 - [MakeAIVideo](https://makeaivideo.ai/developers): Prompt or script to a finished short video (script, AI or stock scenes, AI voiceover in 24 languages, captions, music) via a REST API with webhooks. Also a hosted MCP server and CLI. Paid plans with a 7-day free trial.
   - docs: https://makeaivideo.ai/docs/api
+- [MartLLM](https://martllm.com): Prepaid API with one POST /v1/video/generations route for text-to-video, first/last-frame image-to-video and reference-image video across models such as Veo 3.1, Kling and Seedance 2.0, on the same key as its text and image models; each job is billed at what its provider charged.
+  - docs: https://martllm.com/docs/media
 - [MiniMax / Hailuo](https://www.minimax.io): Hailuo 2.3 model. Text-to-video and image-to-video up to 1080p, 10s clips.
   - docs: https://platform.minimax.io/docs/guides/video-generation
 - [Morph Studio](https://www.morphstudio.com): No-code AI video studio aggregating Wan 2.6, Kling 2.6 Pro, Seedance, Sora 2, Veo 3 into a single canvas with storyboarding and style transfer.
 - [Muapi](https://muapi.ai): Hosted API for generating video from text prompts or image inputs, with model-specific request schemas and asynchronous results.
   - docs: https://muapi.ai/docs/video-generation
+- [Mynth](https://mynth.io): REST API for text-to-video and image-to-video across a catalog of hosted video models, with image generation on the same API and a TypeScript SDK and CLI.
+  - docs: https://mynth.io/docs
 - [OpenAI Sora](https://openai.com/sora): Text-to-video and image-to-video via the v1/videos endpoint. Sora 2 supports up to 90s at 4K with spatial audio.
   - docs: https://platform.openai.com/docs/api-reference/videos
 - [Pika (v2.2)](https://pika.art/api): Text-to-video and image-to-video with Pikaframes multi-keyframe interpolation. API powered by fal.ai.
@@ -57,8 +61,6 @@
   - docs: https://dreamina.capcut.com
 - [SeedanceCheap](https://seedancecheap.com): REST API for asynchronous video jobs with live model availability, account-scoped request IDs, recovery by request ID, status polling and private result downloads.
   - docs: https://seedancecheap.com/api
-- [UberLLM](https://uberllm.dev): Prepaid API with one POST /v1/video/generations route for text-to-video, first/last-frame image-to-video and reference-image video across models such as Veo 3.1, Kling and Seedance 2.0, on the same key as its text and image models; each job is billed at what its provider charged.
-  - docs: https://uberllm.dev/docs/media
 - [VideoGen](https://videogen.io/videogen-api): REST API and SDKs for script-to-video, voiceover and slideshow-to-video workflows that return finished MP4s with visuals, narration and captions.
   - docs: https://docs.videogen.io
 - [Vidu (Shengshu Technology)](https://www.shengshu.com/en/vidu): Now on Vidu Q3, the first long-form AI video model with native audio-video generation in a single output. Ranked
@@ -234,8 +236,12 @@
 - [HeyGen Streaming Avatar SDK](https://github.com/HeyGen-Official/StreamingAvatarSDK): TypeScript SDK for real-time WebRTC interactive avatar sessions.
 - [HoneyVid](https://honeyvid.ai): MIT-licensed CLI (npx honeyvid, --json output) and hosted OAuth MCP server for coding agents to generate videos and images from template workflows or with Kling, Veo and Seedance.
   - docs: https://honeyvid.ai/mcp
+- [HyperFrames](https://github.com/heygen-com/hyperframes): Open-source AI video editor and HTML-to-video framework: coding agents create, edit and remake videos (launch videos, explainers, captions on existing footage) as HTML, CSS and GSAP, rendered to deterministic MP4 in headless Chrome with FFmpeg, locally, in Docker or on AWS Lambda.
+  - docs: https://hyperframes.heygen.com/introduction
 - [LTX Desktop](https://github.com/Lightricks/LTX-Desktop): Open-source nonlinear video editor with on-device AI generation (text-to-video, image-to-video, audio-to-video, retake). Runs locally on Windows/Linux with NVIDIA GPUs; API mode for macOS. Built on LTX-2.3. v1.0.5 released Apr 2026.
   - docs: https://docs.ltx.video/open-source-model/getting-started/quick-start
+- [Off Grid AI Desktop](https://github.com/off-grid-ai/OGAD): Open-source desktop app for macOS, Windows and Linux that runs Wan 2.2 video models on-device through stable-diffusion.cpp and serves them on a local OpenAI-compatible /v1/videos API, so the OpenAI SDKs work with base_url set to localhost.
+  - docs: https://github.com/off-grid-ai/OGAD/blob/main/docs/API.md#video-generation
 - [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio): Local-first TypeScript CLI and MCP toolkit that lets coding agents compose, edit, generate, and assemble videos from editable plan.json timelines.
 - [rCM (NVIDIA Labs)](https://github.com/NVlabs/rcm): ICLR 2026. JVP-based continuous-time consistency distillation for 10B+ video diffusion models (Wan2.1, Cosmos-Predict2). Generates high-quality videos in 2–4 steps, 15–50x faster than full diffusion. FlashAttention-2 JVP kernel open-sourced.
 - [Remotion](https://www.remotion.dev): React framework for programmatic video generation. Define videos as React components, render server-side via CLI or Lambda (AWS). TypeScript-first; supports any CSS, Canvas, SVG, WebGL.
