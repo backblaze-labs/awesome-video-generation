@@ -364,6 +364,24 @@
   b2_integration: ""
   last_verified: 2026-04-21
 
+- name: Odyssey API
+  url: https://odyssey.ml
+  docs_url: https://documentation.api.odyssey.ml
+  description: Streaming API for real-time interactive video and an asynchronous simulation mode for recorded video. Python and JavaScript SDKs; API keys from a self-serve developer dashboard.
+  category: real-time-and-interactive-video
+  github: odysseyml/odyssey-python
+  b2_integration: ""
+  last_verified: 2026-11-30
+
+- name: Matrix-Game
+  url: https://github.com/SkyworkAI/Matrix-Game
+  description: Open-weight real-time interactive world model that streams game video from keyboard and mouse input. Matrix-Game 4.0 is the latest release.
+  category: real-time-and-interactive-video
+  github: SkyworkAI/Matrix-Game
+  license: MIT
+  b2_integration: ""
+  last_verified: 2026-11-30
+
 # ---------------- Video Style Transfer and Motion ----------------
 
 - name: DomoAI
@@ -395,6 +413,15 @@
     - comfyui
   b2_integration: ""
   last_verified: 2026-09-14
+
+- name: SCAIL-2
+  url: https://github.com/zai-org/SCAIL-2
+  description: Open-weight character animation from a reference image and driving video, with character replacement and multi-character scenes. From Z.ai, built on the Wan stack.
+  category: video-style-transfer-and-motion
+  github: zai-org/SCAIL-2
+  license: Apache-2.0
+  b2_integration: ""
+  last_verified: 2026-11-30
 
 # ---------------- Avatar and Talking Head APIs ----------------
 
@@ -547,6 +574,24 @@
   b2_integration: ""
   last_verified: 2026-11-02
 
+- name: LemonSlice
+  url: https://lemonslice.com
+  docs_url: https://lemonslice.com/docs
+  description: Real-time avatar API that turns a single photo into a video agent over WebRTC. Integrates with LiveKit, Pipecat, and Agora; example projects on GitHub.
+  category: avatar-and-talking-head-apis
+  github: lemonsliceai/lemonslice-examples
+  b2_integration: ""
+  last_verified: 2026-11-30
+
+- name: Beyond Presence
+  url: https://www.beyondpresence.ai
+  docs_url: https://docs.bey.dev/get-started
+  description: Real-time video-agent avatar API with Python and TypeScript SDKs and a LiveKit integration. API keys are generated from a self-serve dashboard.
+  category: avatar-and-talking-head-apis
+  github: bey-dev/bey-python
+  b2_integration: ""
+  last_verified: 2026-11-30
+
 # ---------------- Video Enhancement and Understanding ----------------
 
 - name: Topaz Video AI
@@ -610,6 +655,33 @@
   tags: [enhancement]
   b2_integration: ""
   last_verified: 2026-04-18
+
+- name: SeedVR2
+  url: https://github.com/ByteDance-Seed/SeedVR
+  description: Open-weight diffusion-transformer model for video and image restoration and upscaling (SeedVR2, ICLR 2026).
+  category: video-enhancement-and-understanding
+  github: ByteDance-Seed/SeedVR
+  license: Apache-2.0
+  b2_integration: ""
+  last_verified: 2026-11-30
+
+- name: Practical-RIFE
+  url: https://github.com/hzwer/Practical-RIFE
+  description: RIFE frame-interpolation models with inference scripts for increasing video frame rate.
+  category: video-enhancement-and-understanding
+  github: hzwer/Practical-RIFE
+  license: MIT
+  b2_integration: ""
+  last_verified: 2026-11-30
+
+- name: VideoDB
+  url: https://videodb.io
+  docs_url: https://docs.videodb.io
+  description: Video infrastructure for agents covering indexing, semantic scene search, clipping, streaming, and generative editing. Python and Node.js SDKs plus a hosted MCP server.
+  category: video-enhancement-and-understanding
+  github: video-db/videodb-python
+  b2_integration: ""
+  last_verified: 2026-11-30
 
 # ---------------- Open Source Models ----------------
 
@@ -904,6 +976,24 @@
   license: Apache-2.0
   b2_integration: ""
   last_verified: 2026-06-01
+
+- name: Kandinsky 5.0 Video
+  url: https://github.com/kandinskylab/kandinsky-5
+  description: Open-weight text-to-video and image-to-video models (Lite 2B, Pro 19B), plus image generation and editing. Diffusers support.
+  category: open-source-models
+  github: kandinskylab/kandinsky-5
+  license: MIT
+  b2_integration: ""
+  last_verified: 2026-11-30
+
+- name: InfiniteTalk
+  url: https://github.com/MeiGen-AI/InfiniteTalk
+  description: Open-weight audio-driven talking-video generation for unlimited-length video-to-video dubbing and image-to-video.
+  category: open-source-models
+  github: MeiGen-AI/InfiniteTalk
+  license: Apache-2.0
+  b2_integration: ""
+  last_verified: 2026-11-30
 
 # ---------------- SDKs and Developer Tooling ----------------
 
@@ -1367,6 +1457,22 @@
   license: MIT
   b2_integration: ""
   last_verified: 2026-11-04
+
+- name: Arena Text-to-Video Leaderboard
+  url: https://arena.ai/leaderboard/text-to-video
+  description: Crowd-sourced head-to-head preference leaderboard ranking text-to-video models, with per-video cost shown alongside score.
+  category: evaluation-and-observability
+  b2_integration: ""
+  last_verified: 2026-11-30
+
+- name: Physics-IQ Benchmark
+  url: https://github.com/google-deepmind/physics-IQ-benchmark
+  description: Benchmark and evaluation code testing physical understanding in generative video models. Code is Apache-2.0; data is CC-BY-4.0.
+  category: evaluation-and-observability
+  github: google-deepmind/physics-IQ-benchmark
+  license: Apache-2.0
+  b2_integration: ""
+  last_verified: 2026-11-30
 
 # ---------------- Templates and Example Projects ----------------
 
