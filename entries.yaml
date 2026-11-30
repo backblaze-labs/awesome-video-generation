@@ -1615,3 +1615,14 @@
   tags: [cli, mcp, image-to-video]
   b2_integration: ""
   last_verified: 2026-11-11
+
+- name: Off Grid AI Desktop
+  url: https://github.com/off-grid-ai/OGAD
+  docs_url: https://github.com/off-grid-ai/OGAD/blob/main/docs/API.md#video-generation
+  description: Open-source desktop app for macOS, Windows and Linux that runs Wan 2.2 video models on-device through stable-diffusion.cpp and serves them on a local OpenAI-compatible /v1/videos API, so the OpenAI SDKs work with base_url set to localhost.
+  category: sdks-and-developer-tooling
+  github: off-grid-ai/OGAD
+  license: AGPL-3.0
+  tags: [local, text-to-video, image-to-video]
+  b2_integration: ""
+  last_verified: 2026-11-30
