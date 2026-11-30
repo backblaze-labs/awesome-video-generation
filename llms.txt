@@ -293,7 +293,7 @@
   - docs: https://huggingface.co/spaces/Vchitect/VBench_Leaderboard
 - [AIVideoRunbook](https://github.com/madebysaira/AIVideoRunbook): Offline-first CLI that chains pre/post-render quality gates for AI video. Estimates real cost (sticker x retries), enforces duration/resolution/fps floors, and logs every generation to a local SQLite catalog. Exit codes for automation. MIT.
   - docs: https://github.com/madebysaira/AIVideoRunbook
-- [Arena Text-to-Video Leaderboard](https://arena.ai/leaderboard/text-to-video): Crowd-sourced head-to-head preference leaderboard ranking text-to-video models, with per-video cost shown alongside score.
+- [Arena Text-to-Video Leaderboard](https://arena.ai/leaderboard/video/text-to-video): Crowd-sourced head-to-head preference leaderboard ranking text-to-video models, with per-video cost shown alongside score.
 - [Artificial Analysis Video Arena](https://artificialanalysis.ai/video/arena): Elo-based blind-comparison leaderboard for text-to-video and image-to-video models, with separate tracks for audio-enabled output. Embeddable leaderboard widgets and HuggingFace Space.
   - docs: https://artificialanalysis.ai/video/leaderboard/text-to-video
 - [Physics-IQ Benchmark](https://github.com/google-deepmind/physics-IQ-benchmark): Benchmark and evaluation code testing physical understanding in generative video models. Code is Apache-2.0; data is CC-BY-4.0.
