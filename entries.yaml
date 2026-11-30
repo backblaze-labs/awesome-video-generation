@@ -365,8 +365,7 @@
   last_verified: 2026-04-21
 
 - name: Odyssey API
-  url: https://odyssey.ml
-  docs_url: https://documentation.api.odyssey.ml
+  url: https://documentation.api.odyssey.ml
   description: Streaming API for real-time interactive video and an asynchronous simulation mode for recorded video. Python and JavaScript SDKs; API keys from a self-serve developer dashboard.
   category: real-time-and-interactive-video
   github: odysseyml/odyssey-python
@@ -375,10 +374,10 @@
 
 - name: Matrix-Game
   url: https://github.com/SkyworkAI/Matrix-Game
-  description: Open-weight real-time interactive world model that streams game video from keyboard and mouse input. Matrix-Game 4.0 is the latest release.
+  description: Open-weight interactive world models from Skywork AI that render game video from player input in real time. Matrix-Game 4.0 (Apache-2.0) pairs a game engine with a streaming neural renderer; earlier versions are MIT.
   category: real-time-and-interactive-video
   github: SkyworkAI/Matrix-Game
-  license: MIT
+  license: Apache-2.0
   b2_integration: ""
   last_verified: 2026-11-30
 
@@ -416,7 +415,7 @@
 
 - name: SCAIL-2
   url: https://github.com/zai-org/SCAIL-2
-  description: Open-weight character animation from a reference image and driving video, with character replacement and multi-character scenes. From Z.ai, built on the Wan stack.
+  description: Open-weight character animation from a reference image and driving video, with character replacement and multi-character scenes. From Z.ai, built on the Wan stack. Weights listed as MIT on Hugging Face.
   category: video-style-transfer-and-motion
   github: zai-org/SCAIL-2
   license: Apache-2.0

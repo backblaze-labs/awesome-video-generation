@@ -79,8 +79,8 @@ Maintained by [Backblaze](https://www.backblaze.com).
 - **[Helios (PKU Yuan Group)](https://github.com/PKU-YuanGroup/Helios)** – 14B autoregressive diffusion model for T2V, I2V, and V2V. Generates minute-scale video at 19.5 FPS on a single H100 without KV-cache or causal masking. Three weight variants (Base, Mid, Distilled) on HuggingFace. Diffusers-compatible; group offloading reduces VRAM to ~6 GB. [Docs](https://pku-yuangroup.github.io/Helios-Page/)
 - **[HY-WorldPlay (Tencent)](https://github.com/Tencent-Hunyuan/HY-WorldPlay)** – Streaming video diffusion model for real-time interactive world generation at 24fps. Accepts image or text prompt; responds to keyboard/mouse camera inputs. WorldPlay-5B and 8B weights open. Built on HunyuanVideo 1.5. [Docs](https://huggingface.co/tencent/HY-WorldPlay)
 - **[LongLive (NVIDIA Labs)](https://github.com/NVlabs/LongLive)** – ICLR 2026. Real-time interactive long video generation at 20.7 FPS on a single H100. Accepts sequential user prompts; generates up to 240s with visual consistency via KV-recache and frame-level attention sink. LongLive-1.3B weights on HuggingFace. [Docs](https://nvlabs.github.io/LongLive/)
-- **[Matrix-Game](https://github.com/SkyworkAI/Matrix-Game)** – Open-weight real-time interactive world model that streams game video from keyboard and mouse input. Matrix-Game 4.0 is the latest release.
-- **[Odyssey API](https://odyssey.ml)** – Streaming API for real-time interactive video and an asynchronous simulation mode for recorded video. Python and JavaScript SDKs; API keys from a self-serve developer dashboard. [Docs](https://documentation.api.odyssey.ml)
+- **[Matrix-Game](https://github.com/SkyworkAI/Matrix-Game)** – Open-weight interactive world models from Skywork AI that render game video from player input in real time. Matrix-Game 4.0 (Apache-2.0) pairs a game engine with a streaming neural renderer; earlier versions are MIT.
+- **[Odyssey API](https://documentation.api.odyssey.ml)** – Streaming API for real-time interactive video and an asynchronous simulation mode for recorded video. Python and JavaScript SDKs; API keys from a self-serve developer dashboard.
 - **[PixVerse](https://pixverse.ai)** – Text-to-video and image-to-video platform. PixVerse-R1 adds real-time interactive video at 720p HD with native audio. [Docs](https://docs.platform.pixverse.ai)
 
 ## Avatar and Talking Head APIs
@@ -112,7 +112,7 @@ Maintained by [Backblaze](https://www.backblaze.com).
 
 - **[DomoAI](https://www.domoai.app)** – AI video-to-video style remixer. 50+ styles (anime, Ghibli, cinematic). v2.4.1 supports text-to-video, image-to-video, talking avatars, and animation.
 - **[ReShot](https://github.com/maosika-ai/reshot)** – Open-source motion transfer via depth maps. Turns a reference video into a depth-map video so Seedance 2.0/2.5, MiniMax H3 or Wan VACE repeat its choreography and camera moves with your own characters. CLI, local web UI, ComfyUI nodes; runs on an 8 GB GPU, Apple Silicon or CPU. [Docs](https://github.com/maosika-ai/reshot/blob/main/docs/USAGE.md) | SDK: [Python](https://pypi.org/project/reshot/)
-- **[SCAIL-2](https://github.com/zai-org/SCAIL-2)** – Open-weight character animation from a reference image and driving video, with character replacement and multi-character scenes. From Z.ai, built on the Wan stack.
+- **[SCAIL-2](https://github.com/zai-org/SCAIL-2)** – Open-weight character animation from a reference image and driving video, with character replacement and multi-character scenes. From Z.ai, built on the Wan stack. Weights listed as MIT on Hugging Face.
 - **[Viggle AI](https://viggle.ai)** – Motion-transfer video tool that animates static characters to match a motion video or live webcam input. Mix Mode, Live Mode, and VTubing support. 40M+ users.
 
 ## Video Enhancement and Understanding
