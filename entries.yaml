@@ -1498,6 +1498,20 @@
   b2_integration: ""
   last_verified: 2026-11-30
 
+
+- name: AIVideoWatch
+  url: https://aivideowatch.com
+  docs_url: https://aivideowatch.com/api-docs
+  description: Open pricing index and cost-per-clip benchmark tracking 1,188+ rates across 53 AI video platforms and 31 models, published as CC-BY-4.0 JSON/CSV data with a REST API, CLI/SDKs, and remote MCP server (https://aivideowatch.com/api/mcp).
+  category: evaluation-and-observability
+  github: watchingyourback1/ai-video-pricing-index
+  sdks:
+    - {language: TypeScript, url: https://www.npmjs.com/package/aivideowatch}
+    - {language: Python, url: https://pypi.org/project/aivideowatch/}
+  license: CC-BY-4.0
+  b2_integration: ""
+  last_verified: 2026-12-01
+
 # ---------------- Templates and Example Projects ----------------
 
 - name: fal.ai Next.js Video Generator
