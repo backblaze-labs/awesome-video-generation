@@ -6,7 +6,7 @@ Thanks for your interest in contributing. This list is the single source for dev
 
 1. Fork this repo.
 2. Edit **`entries.yaml`** only. Do not edit `README.md` or `llms.txt` — those are regenerated from `entries.yaml`.
-3. Place your entry in the appropriate category (see `categories.yaml` for the list of valid category slugs).
+3. Set `category` to a slug from `categories.yaml`, and add your entry directly below the last existing entry of that category in `entries.yaml`, not at the end of the file. Appending at the end makes every open PR conflict with the others.
 4. Open a PR. One entry per PR.
 
 A maintainer will validate your entry, regenerate `README.md` + `llms.txt`, and merge.
