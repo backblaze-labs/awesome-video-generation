@@ -1627,3 +1627,14 @@
   tags: [local, text-to-video, image-to-video]
   b2_integration: ""
   last_verified: 2026-11-30
+
+- name: MAGI-2 Prompt Director
+  url: https://github.com/NovaFrameLabs/magi-2-prompt-director
+  docs_url: https://magi2online.com/magi-2-prompt-generator
+  description: Zero-dependency MIT static HTML prompt builder for Sand AI MAGI-2 (480B) structured into 6 visual and native-audio layers (subject, camera/lens, lighting, quoted lip-sync dialogue, Foley cues, room tone) with @Image1/@Image2 Omni-Reference syntax.
+  category: templates-and-example-projects
+  github: NovaFrameLabs/magi-2-prompt-director
+  license: MIT
+  tags: [prompt-builder, text-to-video, image-to-video, native-audio, magi-2]
+  b2_integration: ""
+  last_verified: 2026-12-03
