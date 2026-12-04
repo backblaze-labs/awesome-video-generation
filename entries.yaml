@@ -1584,6 +1584,16 @@
   category: text-to-video-apis
   b2_integration: ""
   last_verified: 2026-11-09
+- name: GenMagic
+  url: https://genmagic.co
+  docs_url: https://genmagic.co/developers
+  description: Unified REST API and remote MCP server for multi-model text-to-video, image-to-video, and reference-guided video generation across Veo 3.1, Seedance 2.0/2.5, Wan 3.0, Runway Gen-4.5, Hailuo 3, and Grok Imagine.
+  category: text-to-video-apis
+  sdks:
+    - {language: JavaScript, url: https://www.npmjs.com/package/genmagic}
+    - {language: Python, url: https://pypi.org/project/genmagic/}
+  b2_integration: ""
+  last_verified: 2026-12-04
 - name: YumCut
   url: https://github.com/IgorShadurin/app.yumcut.com
   docs_url: https://app.yumcut.com/api/user/v1/docs
