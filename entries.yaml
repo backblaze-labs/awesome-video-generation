@@ -1584,6 +1584,19 @@
   category: text-to-video-apis
   b2_integration: ""
   last_verified: 2026-11-09
+
+- name: varg
+  url: https://varg.ai
+  docs_url: https://docs.varg.ai
+  description: One REST API, MCP server and CLI for text-to-video, image-to-video and reference-to-video on hosted models including Seedance 2.5, Kling 4, Veo 3.1, Wan 3 and HappyWan, with asynchronous jobs, cost estimates before each job and file storage.
+  category: text-to-video-apis
+  github: vargHQ/sdk
+  license: Apache-2.0
+  sdks:
+    - {language: TypeScript, url: https://www.npmjs.com/package/vargai}
+  b2_integration: ""
+  last_verified: 2026-12-08
+
 - name: YumCut
   url: https://github.com/IgorShadurin/app.yumcut.com
   docs_url: https://app.yumcut.com/api/user/v1/docs
