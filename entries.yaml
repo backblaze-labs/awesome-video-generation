@@ -1627,3 +1627,14 @@
   tags: [local, text-to-video, image-to-video]
   b2_integration: ""
   last_verified: 2026-11-30
+
+- name: Awesome Meta Muse Video 2 Videos & Skill (SunoMV)
+  url: https://github.com/mofa-si/awesome-muse-video-2-videos
+  docs_url: https://suno.bi/mcp
+  description: MIT-licensed curated showcase of 53 Meta Muse Video 2 videos (4–30s 720p native stereo, up to 20 reference images + 5 audio references) with verbatim public prompts, an installable Agent Skill (npx skills add), and hosted HTTP MCP server (suno.bi/api/mcp).
+  category: templates-and-example-projects
+  github: mofa-si/awesome-muse-video-2-videos
+  license: MIT
+  tags: [mcp, text-to-video, image-to-video, reference-to-video, music-video]
+  b2_integration: ""
+  last_verified: 2026-12-17
