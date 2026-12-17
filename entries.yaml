@@ -1605,6 +1605,18 @@
   license: Apache-2.0
   b2_integration: ""
   last_verified: 2026-09-27
+- name: AI Drama Studio
+  url: https://github.com/aksamitsah/ai-drama-studio
+  docs_url: https://github.com/aksamitsah/ai-drama-studio#contents
+  description: Desktop app for Mac and Windows that writes a vertical short-drama series with Claude Code and generates it with Vertex AI Veo, Nano Banana and Gemini TTS, with cost approval before each run, dubbing into extra languages and ffmpeg assembly.
+  category: templates-and-example-projects
+  github: aksamitsah/ai-drama-studio
+  license: MIT
+  tags:
+    - short-form-video
+    - self-hosted
+  b2_integration: ""
+  last_verified: 2026-12-17
 
 - name: HoneyVid
   url: https://honeyvid.ai
