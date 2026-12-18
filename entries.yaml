@@ -299,6 +299,17 @@
   b2_integration: ""
   last_verified: 2026-11-24
 
+- name: ModelPop AI
+  url: https://modelpop.dev
+  docs_url: https://modelpop.dev/docs/
+  description: Unified OpenAI-compatible video and multimodal API (POST /v1/videos) and hosted Streamable HTTP MCP server (modelpop.dev/mcp) for Sand AI Magi-2, Alibaba HappyWan (Wan 4), ByteDance Seedance 2.5, MiniMax-H3, Wan 3.0, and Grok Imagine Video 1.5 with Idempotency-Key retry safety.
+  category: text-to-video-apis
+  github: modelpop-ai/modelpop-mcp-server
+  license: MIT
+  tags: [aggregator, image-to-video, mcp]
+  b2_integration: ""
+  last_verified: 2026-12-18
+
 # ---------------- Real-Time and Interactive Video ----------------
 
 - name: Decart (Lucy 2)
