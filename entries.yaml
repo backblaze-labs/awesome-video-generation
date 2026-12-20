@@ -299,6 +299,15 @@
   b2_integration: ""
   last_verified: 2026-11-24
 
+- name: CLōD
+  url: https://clod.io
+  docs_url: https://app.clod.io/docs
+  description: OpenAI-compatible API and remote MCP server for text-to-video and image-to-video across hosted models such as Seedance, Veo 3.1, Kling and MiniMax, with text LLMs and image generation available on the same API key.
+  category: text-to-video-apis
+  tags: [aggregator, image-to-video, openai-compatible, mcp]
+  b2_integration: ""
+  last_verified: 2026-12-20
+
 # ---------------- Real-Time and Interactive Video ----------------
 
 - name: Decart (Lucy 2)
