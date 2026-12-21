@@ -1606,6 +1606,17 @@
   b2_integration: ""
   last_verified: 2026-09-27
 
+- name: Nexior
+  url: https://github.com/AceDataCloud/Nexior
+  docs_url: https://github.com/AceDataCloud/Nexior#option-b--docker-self-host
+  description: Self-hostable media application for developers building a branded video workspace backed by hosted text-to-video and image-to-video APIs.
+  category: templates-and-example-projects
+  github: AceDataCloud/Nexior
+  license: MIT
+  tags: [self-hosted, image-to-video, text-to-video]
+  b2_integration: ""
+  last_verified: 2026-12-21
+
 - name: HoneyVid
   url: https://honeyvid.ai
   docs_url: https://honeyvid.ai/mcp
