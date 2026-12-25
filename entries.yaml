@@ -1584,6 +1584,15 @@
   category: text-to-video-apis
   b2_integration: ""
   last_verified: 2026-11-09
+
+- name: PoYo
+  url: https://poyo.ai
+  docs_url: https://docs.poyo.ai
+  description: REST API for text-to-video and image-to-video models including Seedance, Kling, Veo and Wan, with asynchronous tasks, status polling and signed webhooks.
+  category: text-to-video-apis
+  b2_integration: ""
+  last_verified: 2026-12-25
+
 - name: YumCut
   url: https://github.com/IgorShadurin/app.yumcut.com
   docs_url: https://app.yumcut.com/api/user/v1/docs
