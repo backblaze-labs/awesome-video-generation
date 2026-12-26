@@ -1627,3 +1627,14 @@
   tags: [local, text-to-video, image-to-video]
   b2_integration: ""
   last_verified: 2026-11-30
+
+
+- name: AIGC Ultra Prompt
+  url: https://prompts.aigcultra.com
+  docs_url: https://prompts.aigcultra.com/converter
+  description: Free browser-based AI video prompt builder, cross-model syntax converter, and 84-clip reviewed I2V comparison gallery covering Meta Muse Video 2, Kling 4.5, Seedance 2.6, MiniMax H3, Google Veo 3.1, HappyWan, FLUX 3.1 Video, and Gemini Omni.
+  category: templates-and-example-projects
+  github: yygmind/aigc-ultra-video-prompts
+  license: MIT
+  b2_integration: ""
+  last_verified: 2026-12-26
