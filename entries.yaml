@@ -1584,6 +1584,15 @@
   category: text-to-video-apis
   b2_integration: ""
   last_verified: 2026-11-09
+- name: IdeasGlow
+  url: https://ideasglow.ai/en/
+  docs_url: https://ideasglow.ai/en/docs/
+  description: Asynchronous REST API (POST /api/v3/contents/generations/tasks, BytePlus ModelArk-compatible) for Seedance 2.5-Mini and HappyWan text-to-video and image-to-video generation with OpenAPI 3.1 specification and an open-source browser canvas toolkit.
+  category: text-to-video-apis
+  github: ideasglow/ideasglow-studio
+  license: MIT
+  b2_integration: ""
+  last_verified: 2026-12-29
 - name: YumCut
   url: https://github.com/IgorShadurin/app.yumcut.com
   docs_url: https://app.yumcut.com/api/user/v1/docs
