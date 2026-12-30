@@ -1584,6 +1584,18 @@
   category: text-to-video-apis
   b2_integration: ""
   last_verified: 2026-11-09
+- name: GenMagic
+  url: https://genmagic.co
+  docs_url: https://genmagic.co/developers
+  description: OpenAI-compatible REST API and remote MCP server for 43 video models (Veo 3.1, Seedance 2.6, Kling 4.5, Meta Muse Video 2, Wan 3.0, HappyWan, FLUX Video Upscale V2) plus image, voice and music on one prepaid pay-per-result balance, with 100-item spend-capped Batch API and free MP4 clip stitching.
+  category: text-to-video-apis
+  github: founden-bot/ai-video-agency-kit
+  sdks:
+    - {language: Node, url: https://www.npmjs.com/package/genmagic}
+    - {language: Python, url: https://pypi.org/project/genmagic/}
+  tags: [openai-compatible, mcp, batch-api, image-to-video, pay-as-you-go]
+  b2_integration: ""
+  last_verified: 2026-12-30
 - name: YumCut
   url: https://github.com/IgorShadurin/app.yumcut.com
   docs_url: https://app.yumcut.com/api/user/v1/docs
