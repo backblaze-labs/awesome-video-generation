@@ -68,6 +68,7 @@ Maintained by [Backblaze](https://www.backblaze.com).
 - **[Vidu (Shengshu Technology)](https://www.shengshu.com/en/vidu)** – Now on Vidu Q3, the first long-form AI video model with native audio-video generation in a single output. Ranked
 - **[Wan 2.7 (Alibaba)](https://fal.ai/wan-2.7)** – Commercial successor to open-weight Wan 2.2. Native 1080p, 2–15s clips, first-and-last-frame control, up to 5 reference inputs, instruction-based video editing. Via DashScope and fal.ai at $0.10/sec. [Docs](https://help.aliyun.com/zh/model-studio/wanx-video-generation)
 - **[xAI Aurora / Grok Imagine](https://x.ai)** – Text-to-video and image-to-video using xAI's Aurora autoregressive MoE model. 6–15s clips at 720p with synchronized audio. [Docs](https://x.ai/news/grok-imagine-api)
+- **[Giky API](https://gikyapi.com)** – Unified pay-as-you-go API, hosted MCP server (`https://gikyapi.com/mcp`), and CLI (`pip install gikyapi` / `npx @gikyapi/mcp`) for 54+ video, image, and music models including Seedance 2.5, Kling 4.0, Sora 2, Veo 3.1, Wan 3.0, and Nano Banana 3, with `$0.00` failed-task billing. [Docs](https://gikyapi.com/docs/)
 
 ## Real-Time and Interactive Video
 
