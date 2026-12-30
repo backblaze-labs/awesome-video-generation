@@ -299,6 +299,14 @@
   b2_integration: ""
   last_verified: 2026-11-24
 
+- name: PlotFun Creator API
+  url: https://www.plotfun.com/drama-studio
+  docs_url: https://www.plotfun.com/docs/api-gateway
+  description: OpenAI-compatible text gateway and asynchronous REST media API (/api/v1/media/generations) for multi-model image, audio, and native-sound video generation (including funVideo Real from $0.002/s), with required idempotency keys, per-key spend limits, and model allowlists.
+  category: text-to-video-apis
+  b2_integration: ""
+  last_verified: 2026-12-30
+
 # ---------------- Real-Time and Interactive Video ----------------
 
 - name: Decart (Lucy 2)
