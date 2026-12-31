@@ -128,6 +128,7 @@ Maintained by [Backblaze](https://www.backblaze.com).
 - **[Twelve Labs](https://www.twelvelabs.io)** – Video understanding and intelligence API. Multimodal semantic search, analysis, and text generation from video content. [Docs](https://docs.twelvelabs.io)
 - **[Video2X](https://github.com/k4yt3x/video2x)** – C/C++ framework for AI video super-resolution and frame interpolation. Supports Real-ESRGAN, Real-CUGAN, and RIFE via Vulkan. GUI and CLI. Docker images on GHCR. [Docs](https://github.com/k4yt3x/video2x/wiki)
 - **[VideoDB](https://videodb.io)** – Video infrastructure for agents covering indexing, semantic scene search, clipping, streaming, and generative editing. Python and Node.js SDKs plus a hosted MCP server. [Docs](https://docs.videodb.io)
+- **[VidTidy](https://vidtidy.cn/tools/subtitle-remover)** – AI hard-subtitle/watermark cleanup and HD restoration API for your own or licensed videos, plus transcript extraction and a remote MCP server (`https://mcp.vidtidy.cn/mcp`). Freemium; pricing at https://vidtidy.cn/pricing.
 - **[WebSR](https://github.com/sb2702/websr)** – JavaScript/WebGPU library for real-time AI video and image upscaling in the browser. Multiple pre-trained network sizes (animation, real-life, 3D content), worker thread support, and a custom training pipeline. Installable via npm. SDK: [JavaScript](https://www.npmjs.com/package/@websr/websr)
 
 ## Open Source Models
