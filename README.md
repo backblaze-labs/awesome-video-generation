@@ -196,6 +196,8 @@ Maintained by [Backblaze](https://www.backblaze.com).
 - **[Vidmoat](https://www.vidmoat.com)** – Hosted video editing API on the same engine as the Vidmoat web editor. REST endpoints (OpenAPI 3.1) and a remote MCP server import footage, edit a multi-track timeline, and render MP4s. [Docs](https://developer.vidmoat.com/developer/docs/api)
 - **[Wan2GP](https://github.com/deepbeepmeep/Wan2GP)** – Low-VRAM inference GUI and server for Wan 2.1/2.2, HunyuanVideo, LTX-Video, and Flux. Runs on 6 GB VRAM via int8/fp8/GGUF/NV FP4 quantization. Supports AMD RDNA and older Nvidia GPUs. Gradio web UI with mask editor and motion designer. Custom community license; free for non-commercial use.
 
+- **[code2video](https://github.com/johboby/code2video)** – Video-as-code orchestration engine: describe the video via brief, DSL, or Python, and it arranges scenes, narration, subtitles, and music, rendering fully locally with frame-deterministic output. | SDK: Python
+
 ## Infrastructure and Deployment
 
 > GPU platforms, video processing, storage and CDN, and playback libraries.
